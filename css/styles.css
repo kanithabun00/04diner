@@ -1,0 +1,603 @@
+@charset "UTF-8";
+/*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */
+/* Document
+   ========================================================================== */
+/**
+ * 1. Correct the line height in all browsers.
+ * 2. Prevent adjustments of font size after orientation changes in iOS.
+ */
+html {
+  line-height: 1.15; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+}
+
+/* Sections
+   ========================================================================== */
+/**
+ * Remove the margin in all browsers.
+ */
+body {
+  margin: 0;
+}
+
+/**
+ * Render the `main` element consistently in IE.
+ */
+main {
+  display: block;
+}
+
+/**
+ * Correct the font size and margin on `h1` elements within `section` and
+ * `article` contexts in Chrome, Firefox, and Safari.
+ */
+h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+}
+
+/* Grouping content
+   ========================================================================== */
+/**
+ * 1. Add the correct box sizing in Firefox.
+ * 2. Show the overflow in Edge and IE.
+ */
+hr {
+  box-sizing: content-box; /* 1 */
+  height: 0; /* 1 */
+  overflow: visible; /* 2 */
+}
+
+/**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+pre {
+  font-family: monospace, monospace; /* 1 */
+  font-size: 1em; /* 2 */
+}
+
+/* Text-level semantics
+   ========================================================================== */
+/**
+ * Remove the gray background on active links in IE 10.
+ */
+a {
+  background-color: transparent;
+}
+
+/**
+ * 1. Remove the bottom border in Chrome 57-
+ * 2. Add the correct text decoration in Chrome, Edge, IE, Opera, and Safari.
+ */
+abbr[title] {
+  border-bottom: none; /* 1 */
+  text-decoration: underline; /* 2 */
+  text-decoration: underline dotted; /* 2 */
+}
+
+/**
+ * Add the correct font weight in Chrome, Edge, and Safari.
+ */
+b,
+strong {
+  font-weight: bolder;
+}
+
+/**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+code,
+kbd,
+samp {
+  font-family: monospace, monospace; /* 1 */
+  font-size: 1em; /* 2 */
+}
+
+/**
+ * Add the correct font size in all browsers.
+ */
+small {
+  font-size: 80%;
+}
+
+/**
+ * Prevent `sub` and `sup` elements from affecting the line height in
+ * all browsers.
+ */
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/* Embedded content
+   ========================================================================== */
+/**
+ * Remove the border on images inside links in IE 10.
+ */
+img {
+  border-style: none;
+}
+
+/* Forms
+   ========================================================================== */
+/**
+ * 1. Change the font styles in all browsers.
+ * 2. Remove the margin in Firefox and Safari.
+ */
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit; /* 1 */
+  font-size: 100%; /* 1 */
+  line-height: 1.15; /* 1 */
+  margin: 0; /* 2 */
+}
+
+/**
+ * Show the overflow in IE.
+ * 1. Show the overflow in Edge.
+ */
+button,
+input { /* 1 */
+  overflow: visible;
+}
+
+/**
+ * Remove the inheritance of text transform in Edge, Firefox, and IE.
+ * 1. Remove the inheritance of text transform in Firefox.
+ */
+button,
+select { /* 1 */
+  text-transform: none;
+}
+
+/**
+ * Correct the inability to style clickable types in iOS and Safari.
+ */
+/**
+ * Remove the inner border and padding in Firefox.
+ */
+button::-moz-focus-inner,
+[type=button]::-moz-focus-inner,
+[type=reset]::-moz-focus-inner,
+[type=submit]::-moz-focus-inner {
+  border-style: none;
+  padding: 0;
+}
+
+/**
+ * Restore the focus styles unset by the previous rule.
+ */
+button:-moz-focusring,
+[type=button]:-moz-focusring,
+[type=reset]:-moz-focusring,
+[type=submit]:-moz-focusring {
+  outline: 1px dotted ButtonText;
+}
+
+/**
+ * Correct the padding in Firefox.
+ */
+fieldset {
+  padding: 0.35em 0.75em 0.625em;
+}
+
+/**
+ * 1. Correct the text wrapping in Edge and IE.
+ * 2. Correct the color inheritance from `fieldset` elements in IE.
+ * 3. Remove the padding so developers are not caught out when they zero out
+ *    `fieldset` elements in all browsers.
+ */
+legend {
+  box-sizing: border-box; /* 1 */
+  color: inherit; /* 2 */
+  display: table; /* 1 */
+  max-width: 100%; /* 1 */
+  padding: 0; /* 3 */
+  white-space: normal; /* 1 */
+}
+
+/**
+ * Add the correct vertical alignment in Chrome, Firefox, and Opera.
+ */
+progress {
+  vertical-align: baseline;
+}
+
+/**
+ * Remove the default vertical scrollbar in IE 10+.
+ */
+textarea {
+  overflow: auto;
+}
+
+/**
+ * 1. Add the correct box sizing in IE 10.
+ * 2. Remove the padding in IE 10.
+ */
+[type=checkbox],
+[type=radio] {
+  box-sizing: border-box; /* 1 */
+  padding: 0; /* 2 */
+}
+
+/**
+ * Correct the cursor style of increment and decrement buttons in Chrome.
+ */
+[type=number]::-webkit-inner-spin-button,
+[type=number]::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/**
+ * 1. Correct the odd appearance in Chrome and Safari.
+ * 2. Correct the outline style in Safari.
+ */
+[type=search] {
+  outline-offset: -2px; /* 2 */
+}
+
+/**
+ * Remove the inner padding in Chrome and Safari on macOS.
+ */
+[type=search]::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/**
+ * 1. Correct the inability to style clickable types in iOS and Safari.
+ * 2. Change font properties to `inherit` in Safari.
+ */
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+
+/* Interactive
+   ========================================================================== */
+/*
+ * Add the correct display in Edge, IE 10+, and Firefox.
+ */
+details {
+  display: block;
+}
+
+/*
+ * Add the correct display in all browsers.
+ */
+summary {
+  display: list-item;
+}
+
+/* Misc
+   ========================================================================== */
+/**
+ * Add the correct display in IE 10+.
+ */
+template {
+  display: none;
+}
+
+/**
+ * Add the correct display in IE 10.
+ */
+[hidden] {
+  display: none;
+}
+
+/* Prevent adjustments of font size after orientation changes in IE on Windows Phone and in iOS.  */
+html {
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+}
+
+/*  Apply a natural box layout model to all elements  */
+* {
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+/* --------------------------- BODY --------------------------- */
+body {
+  font-family: "Quicksand", sans-serif;
+  font-weight: 400;
+  min-width: 320px;
+}
+
+/* --------------------------- HEADER --------------------------- */
+header {
+  display: grid;
+  grid-template-columns: 68px auto;
+  column-gap: 16px;
+  align-items: center;
+  padding: 0.5rem 16px;
+}
+header span {
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: #6A3708;
+}
+
+/* --------------------------- NAVIGATION STUFF GOES HERE --------------------------- */
+#navWrapper {
+  background-color: #6A3708;
+}
+
+nav {
+  /* open class styling */
+}
+nav #btn::before {
+  content: "☰";
+}
+nav #btn {
+  border: none;
+  background: none;
+  color: #F39501;
+  font-size: 2rem;
+  padding: 0;
+  margin-left: 0.8rem;
+  width: 44px;
+  height: 44px;
+  font-weight: 300;
+  cursor: pointer;
+}
+nav ul.menuItems {
+  list-style-type: none;
+  margin: 0;
+  padding: 0 0 0.6rem 0;
+  display: none;
+}
+nav ul.menuItems li a {
+  display: block;
+  padding: 1rem 1.5rem;
+  text-decoration: none;
+  color: #FFFFFF;
+}
+nav ul.menuItems li.active a {
+  background-color: #F39501;
+  color: #6A3708;
+  font-weight: 700;
+}
+nav ul.open.menuItems {
+  display: block;
+}
+nav #btn.open::before {
+  content: "x";
+  font-size: 3rem;
+}
+
+/* --------------------------- MAIN STUFF GOES HERE --------------------------- */
+main h1 {
+  padding: 1rem 16px 0.5rem 16px;
+  font-size: 1.5rem;
+  color: #383838;
+  font-weight: 700;
+}
+main p {
+  padding: 0.5rem 16px;
+  color: #383838;
+}
+
+.container {
+  padding: 0 16px;
+}
+.container section {
+  background-color: transparent;
+  overflow: hidden;
+  margin: 1rem 0;
+}
+.container section p, .container section img {
+  margin: 0;
+  padding: 1rem 16px;
+}
+.container section h2 {
+  margin: 0.8rem 0 1rem 0;
+  font-size: 1.2rem;
+  text-align: center;
+  color: #6A3708;
+}
+.container section img {
+  width: 100%;
+  height: auto;
+  display: block;
+  padding: 0;
+  border-radius: 4px;
+}
+.container section p {
+  font-style: italic;
+  font-size: 0.95rem;
+  text-align: center;
+  line-height: 1.5;
+}
+.container section a {
+  display: block;
+  background-color: #F39501;
+  padding: 0.5rem;
+  text-align: center;
+  margin: 0.5rem 2rem;
+  border-radius: 12px;
+  color: #383838;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* --------------------------- FOOTER --------------------------- */
+#footerWrapper {
+  background-color: #6A3708;
+  margin-top: 6rem;
+}
+
+footer {
+  padding: 2rem 16px;
+  color: #FFFFFF;
+  font-weight: 300;
+}
+footer section.contact {
+  display: grid;
+  place-items: center;
+  margin-bottom: 2.5rem;
+}
+footer section.contact .contact-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+footer section.contact p {
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+}
+footer section.contact p a {
+  color: #FFFFFF;
+  text-decoration: none;
+}
+footer section.contact i {
+  color: #F39501;
+  padding-right: 8px;
+  font-size: 1.5rem;
+}
+footer section.social {
+  margin-bottom: 2.5rem;
+  display: flex;
+  justify-content: center;
+}
+footer section.social a {
+  display: block;
+  background-color: #F39501;
+  border-radius: 30px;
+  font-size: 2rem;
+  margin: 0.5rem;
+  padding: 0.6rem 0.7rem 0.4rem 0.7rem;
+  color: #6A3708;
+}
+footer section.location {
+  margin-bottom: 2.5rem;
+  font-size: 1.1rem;
+  text-align: center;
+}
+footer section.location address {
+  line-height: 1.5;
+}
+footer p.legal {
+  margin: 0;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+@media only screen and (min-width: 35rem) {
+  /* MAIN STUFF GOES HERE  */
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .container section {
+    display: flex;
+    flex-direction: column;
+    flex-basis: calc(50% - 8px);
+  }
+  .container section h2 {
+    order: 0;
+    margin: 1rem 0 0 0;
+  }
+  .container section img {
+    order: -1;
+  }
+  /* FOOTER STUFF GOES HERE  */
+  footer section.location {
+    place-items: center;
+    margin-left: -5rem;
+    text-align: left;
+  }
+  footer div {
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+  }
+}
+@media only screen and (min-width: 64rem) {
+  header, nav, main {
+    max-width: 1200px;
+    margin: auto;
+  }
+  /* NAVIGATION STUFF GOES HERE  */
+  #navWrapper {
+    background-color: #FFFFFF;
+  }
+  nav #btn {
+    display: none;
+  }
+  nav ul.menuItems li a {
+    color: #858585;
+    font-weight: 500;
+    padding: 1rem;
+  }
+  nav ul.menuItems li.active a {
+    display: inline-block;
+    text-decoration: none;
+    padding-bottom: 1.1rem;
+    background-color: #FFFFFF;
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: 75%;
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1576 141"><path d="M153.58 20.56c54.61 7.77 11.57 2.06 114.89 15.59 13.33 1.74 90.26 10.48 91.36 10.58 134.57 12.96 190.69 18.5 388.54 25.15 129.22 1.29 93.08 1.1 154.55.57 81.39-.71 59.62-.04 125.55-4.57 63.95-4.4 45.79-3.03 63.95-4.82 122.74-12.1 74.45-6.7 196.81-22.16.11-.01 87.68-12.88 144.71-23.82l59.43-11.39c1.85-.35 3.34 1.62 4.26 2.89 5.62 7.81 7.57 23.36 5.18 27.51 24.07-1.73 36.84-3.04 53.78-2.26 2.94.14 5.88.72 8.79 1.14 7.63 2.7 13.25 29.31 8.37 33.57a11.5 11.5 0 0 1-6.34 3.04 61.01 61.01 0 0 1-21.5 10.23c-4.78 1.12-7.26 1.09-26.8 2.32-26.15 1.64-20.08 2.59-70.36 10.41-124.17 19.35-260.96 36.26-386.48 42.12-203.77 9.49-418.63-.99-621.76-19.77C188.84 102.05 36.15 75.18 30.07 74.7a10.51 10.51 0 0 1-4.75-1.64c-1.91-1.23-3.06-3.52-4.14-5.42-5.56-9.8-6.47-22.79-4.73-27.16-2.45-1.29-4.88-2.65-7.33-3.91C4.2 34.06-2.72 12.7 1.11 4.47c.85-1.32 1.61-2.4 2.71-3.52C4.57.19 5.83 0 6.95 0c7.42 0 128.62 17.94 146.63 20.56Z" fill="%23F39501"></path></svg>');
+  }
+  nav ul.menuItems, nav ul.menuItems.open {
+    display: flex;
+    justify-content: flex-end;
+  }
+  nav ul.menuItems a:hover {
+    color: #6A3708;
+    display: inline-block;
+    text-decoration: none;
+    padding-bottom: 1.1rem;
+    background-color: #FFFFFF;
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: 75%;
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1576 141"><path d="M153.58 20.56c54.61 7.77 11.57 2.06 114.89 15.59 13.33 1.74 90.26 10.48 91.36 10.58 134.57 12.96 190.69 18.5 388.54 25.15 129.22 1.29 93.08 1.1 154.55.57 81.39-.71 59.62-.04 125.55-4.57 63.95-4.4 45.79-3.03 63.95-4.82 122.74-12.1 74.45-6.7 196.81-22.16.11-.01 87.68-12.88 144.71-23.82l59.43-11.39c1.85-.35 3.34 1.62 4.26 2.89 5.62 7.81 7.57 23.36 5.18 27.51 24.07-1.73 36.84-3.04 53.78-2.26 2.94.14 5.88.72 8.79 1.14 7.63 2.7 13.25 29.31 8.37 33.57a11.5 11.5 0 0 1-6.34 3.04 61.01 61.01 0 0 1-21.5 10.23c-4.78 1.12-7.26 1.09-26.8 2.32-26.15 1.64-20.08 2.59-70.36 10.41-124.17 19.35-260.96 36.26-386.48 42.12-203.77 9.49-418.63-.99-621.76-19.77C188.84 102.05 36.15 75.18 30.07 74.7a10.51 10.51 0 0 1-4.75-1.64c-1.91-1.23-3.06-3.52-4.14-5.42-5.56-9.8-6.47-22.79-4.73-27.16-2.45-1.29-4.88-2.65-7.33-3.91C4.2 34.06-2.72 12.7 1.11 4.47c.85-1.32 1.61-2.4 2.71-3.52C4.57.19 5.83 0 6.95 0c7.42 0 128.62 17.94 146.63 20.56Z" fill="%236A3708"></path></svg>');
+  }
+  /* MAIN STUFF GOES HERE  */
+  .container section {
+    flex-basis: calc(33.3333% - 10.6666666667px);
+  }
+  /* FOOTER STUFF GOES HERE  */
+  footer section.contact a:hover {
+    color: #F39501;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.4rem;
+  }
+  footer section.social a {
+    transition: transform 0.3s ease-in-out;
+  }
+  footer section.social a:hover {
+    background-color: #FFFFFF;
+    transform: translateY(-8px);
+  }
+  footer p.legal {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    margin-left: -5.2rem;
+  }
+  footer div {
+    display: grid;
+    grid-template-columns: auto auto auto;
+  }
+}
